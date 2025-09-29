@@ -1,0 +1,14 @@
+    <footer class="bg-[#FFFFFF] bottom-0 left-0 w-full z-50 h-14 sm:h-12 lg:h-10">
+        <div class="container mx-auto h-full flex flex-col sm:flex-row justify-between items-center px-4 py-2">
+            <!-- Left side text -->
+            <p class="text-black font-semibold md:font-medium text-xs sm:text-sm lg:text-base text-center sm:text-left leading-tight"> 
+                Copyright © 2025 MLS Team for The Official Website of Barangay West Kamias, Quezon City. All Rights Reserved.
+            </p>
+            
+           
+        </div>
+    </footer>
+
+    <script src="./src/main.js"></script>
+</body>
+</html>

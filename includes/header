@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brgy West Kamias</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+          integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+          crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body class="overflow-x-hidden">
+    <!------------------ HEADER -------------------->
+    <header class="bg-[#008000] fixed top-0 left-0 w-full z-50 h-14 sm:h-14 lg:h-10">
+        <div class="container mx-auto h-full flex flex-col sm:flex-row justify-between items-center px-4 py-2">
+            <!-- Left side text -->
+            <p class="text-white font-semibold md:font-medium text-xs sm:text-sm lg:text-base text-center sm:text-left leading-tight"> 
+                The official Website of Barangay West Kamias, Quezon City 
+            </p>
+            <!-- Right side buttons -->
+            <div class="flex space-x-2 mt-0 sm:mt-0">
+                <p id="datetime-display" class="truncate text-white text-xs sm:text-sm lg:text-base text-center sm:text-left font-semibold md:font-medium lg:mr-4 leading-tight"> 
+                    Sunday | September 28, 2025 | 09:23:00 PM 
+                </p>   
+            </div>
+        </div>
+    </header>
+
+    <!-------- Navigation Bar ----------->
+    <nav class="bg-white fixed top-14 sm:top-14 lg:top-10 left-0 w-full z-40 shadow-md">
+        <div class="container mx-auto relative h-16 sm:h-18 lg:h-20 flex justify-between items-center px-0">
+            <!-- Logo and Hamburger Container -->
+            <div class="flex items-center justify-between w-full lg:w-auto">
+                <!-- Logo -->
+                <a href="#home" class="flex items-center space-x-2 sm:space-x-0 sm:pl-0 md:pr-[9rem] lg:pr-[11rem]">
+                    <img src="img/logo1.png" 
+                         class="h-12 w-12 sm:h-14 sm:w-14 lg:h-16 lg:w-16 p-1 object-contain" alt="Logo" />
+                    <div class="flex flex-col text-left leading-none">
+                        <span class="text-sm sm:text-base lg:text-xl font-bold uppercase leading-none tracking-tight md:leading-none md:tracking-wider lg:leading-none lg:tracking-wider">Barangay West Kamias</span>
+                        <span class="text-xs sm:text-sm lg:text-base font-bold uppercase leading-none tracking-tighter md:leading-none md:tracking-wider lg:leading-none lg:tracking-wider">Lungsod Quezon</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation - Large screens only -->
+                <div class="hidden lg:flex">
+                    <ul class="flex space-x-4 items-center">
+                        <li>
+                            <a href="index.php" class="nav-link block py-2 px-2 text-black hover:text-[#009000] transition-all duration-300 border-b-2 border-transparent text-sm xl:text-base font-medium" 
+                               data-page="home">
+                                Home
+                            </a>
+                        </li>
+                        <li>
+                            <a href="about.php" class="nav-link block py-2 px-2 text-black hover:text-[#009000] transition-all duration-300 border-b-2 border-transparent text-sm xl:text-base font-medium" 
+                               data-page="about">
+                                About
+                            </a>
+                        </li>
+                        <li>
+                            <a href="services.php" class="nav-link block py-2 px-2 text-black hover:text-[#009000] transition-all duration-300 border-b-2 border-transparent text-sm xl:text-base font-medium" 
+                               data-page="services">
+                                Services
+                            </a>
+                        </li>
+                        <li>
+                            <a href="newsandevent.php" class="nav-link block py-2 px-2 text-black hover:text-[#009000] transition-all duration-300 border-b-2 border-transparent text-sm xl:text-base font-medium" 
+                               data-page="news">
+                                News & Events
+                            </a>
+                        </li>
+                        <li>
+                            <a href="contact.php" class="nav-link block py-2 px-2 text-black hover:text-[#009000] transition-all duration-300 border-b-2 border-transparent text-sm xl:text-base font-medium" 
+                               data-page="contact">
+                                Contact Us
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                  <!-------------- Profile Customization ----------------->
+                  <div class="hidden flex items-center space-x-0 ml-14 sm:ml-[16.5rem] md:ml-[23rem] lg:ml-[3rem]">
+                      <div class="relative">
+                          <button id="userMenuButton" type="button" class="flex text-sm bg-gray-800 rounded-full focus:ring-4 focus:ring-[#00900] dark:focus:ring-[#8dcc8d]">
+                              <img class="w-8 h-8 rounded-full" src="img/kap1.png" alt="user photo">
+                          </button>
+                          
+                          <div id="userDropdown" class="hidden absolute right-0 mt-2 w-60 text-black bg-white rounded-lg shadow-lg border-2">
+                              <!-- Close button (X) in top-right corner -->
+                              <div class="flex justify-end p-2 border-b">
+                                  <button id="closeDropdown" class="text-gray-400 hover:text-gray-600 focus:outline-none">
+                                      <i class="ri-close-line text-lg"></i>
+                                  </button>
+                              </div>
+                              <div class="px-2 py-2">
+                                  <span class="block text-base text-black">Bonnie Green</span>
+                                  <span class="block text-base text-black truncate">name@flowbite.com</span>
+                              </div>
+                              <ul class="py-0">
+                                  <li><a href="#" class="block px-2 py-[3px] text-base text-black hover:bg-[#009000] hover:text-white">Dashboard</a></li>
+                                  <li><a href="#" class="block px-2 py-[3px] text-base text-black hover:bg-[#009000] hover:text-white">Settings</a></li>
+                                  <li><a href="#" class="block px-2 py-[3px] text-base text-black hover:bg-[#009000] hover:text-white">Sign out</a></li>
+                              </ul>
+                          </div>
+                      </div>
+                  </div>
+                  
+                  <!-------------- Login Button --------------------->
+                  <div id="loginSection" class="flex items-center space-x-2 ml-10 sm:ml-[17.5rem] sm:justify-between md:ml-[18rem] lg:ml-[2rem] lg:mr-2">
+                      <button id="loginBtn" class="bg-[#009000] text-white px-4 py-2 rounded-[25px] hover:bg-[#007000] transition-colors">
+                          Login
+                      </button>
+                      <!-- Hamburger Menu - Mobile & Tablet Only -->
+                      <div class="lg:hidden flex items-center mr-6 lg:mr-4">
+                          <button id="hamburger" class="text-black focus:outline-none">
+                              <i class="ri-menu-3-line text-xl sm:text-2xl"></i>
+                          </button>
+                      </div>
+                  </div>
+            </div>
+
+           
+        
+        <!-- Mobile & Tablet Nav Menu - Hidden by default -->
+        <div class="lg:hidden fixed top-0 left-0 w-full h-full bg-white z-50 transform translate-x-full transition-transform duration-300 ease-in-out" id="nav-menu">
+            <div class="flex flex-col h-full">
+                <!-- Mobile menu header -->
+               <div class="flex justify-between items-center p-2 border-b shadow-sm mt-[3.6rem]">
+                    <div class="flex items-center space-x-2">
+                        <img src="img/logo1.png" 
+                             class="h-10 w-10 object-contain" alt="Logo" />
+                        <span class="text-lg font-bold text-[#009000] uppercase">West Kamias</span>
+                    </div>
+                    <button id="nav-close" class="text-black hover:text-[#009000] focus:outline-none p-2 rounded-full hover:bg-gray-100 transition-colors">
+                        <i class="ri-close-line text-2xl font-bold text-black"></i>
+                    </button>
+                </div>
+                
+                <!-- Mobile navigation menu -->
+                <div class="flex-1 overflow-y-auto">
+                    <ul class="flex flex-col py-2 px-4 space-y-2">
+                        <li>
+                            <a href="index.php" class="m-nav-link block text-lg sm:text-xl font-medium text-black hover:text-[#009000] transition-colors duration-200 py-2 px-4 rounded-lg hover:bg-gray-50" 
+                               data-page="home">
+                                <i class="ri-home-line mr-3"></i>Home
+                            </a>
+                        </li>
+                        <li>
+                            <a href="about.php" class="m-nav-link block text-lg sm:text-xl font-medium text-black hover:text-[#009000] transition-colors duration-200 py-2 px-4 rounded-lg hover:bg-gray-50" 
+                               data-page="about">
+                                <i class="ri-information-line mr-3"></i>About
+                            </a>
+                        </li>
+                        <li>
+                            <a href="services.php" class="m-nav-link block text-lg sm:text-xl font-medium text-black hover:text-[#009000] transition-colors duration-200 py-2 px-4 rounded-lg hover:bg-gray-50" 
+                               data-page="services">
+                                <i class="ri-service-line mr-3"></i>Services
+                            </a>
+                        </li>
+                        <li>
+                            <a href="newsandevent.php" class="m-nav-link block text-lg sm:text-xl font-medium text-black hover:text-[#009000] transition-colors duration-200 py-2 px-4 rounded-lg hover:bg-gray-50" 
+                               data-page="news">
+                                <i class="ri-newspaper-line mr-3"></i>News & Events
+                            </a>
+                        </li>
+                        <li>
+                            <a href="contact.php" class="m-nav-link block text-lg sm:text-xl font-medium text-black hover:text-[#009000] transition-colors duration-200 py-2 px-4 rounded-lg hover:bg-gray-50" 
+                               data-page="contact">
+                                <i class="ri-contacts-line mr-3"></i>Contact Us
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
